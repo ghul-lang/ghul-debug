@@ -4,7 +4,7 @@
     "description": "Source-level debugger for ghūl, via netcoredbg",
     "version": "0.1.0",
     "publisher": "degory",
-    "license": "GPL-3.0",
+    "license": "MIT",
     "repository": {
         "type": "git",
         "url": "https://github.com/ghul-lang/ghul-debug.git"
