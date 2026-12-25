@@ -85,7 +85,7 @@ Produces `ghul-debug-<version>.vsix`. Install with `code --install-extension ghu
 
 ## License
 
-GPL-3.0. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE).
 
 ## Issues
 
